@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--
+## Hi ther я создаю картчоки для ВБ инфографика и т.д
 **magacards/magacards** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
