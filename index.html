@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maga Cards — карточки для Wildberries</title>
+  <meta name="description" content="Создание продающих карточек товаров для Wildberries. Дизайн, инфографика, оформление преимуществ и характеристик." />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Arial,Helvetica,sans-serif;background:#0b0b12;color:#fff;line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;background:rgba(11,11,18,.88);backdrop-filter:blur(12px);border-bottom:1px solid #24243a;z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+    .logo{font-weight:800;font-size:22px}.logo span{color:#a855f7}
+    .navlinks{display:flex;gap:18px;font-size:14px;color:#d8d8e4}
+    .hero{padding:82px 0 60px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+    .badge{display:inline-block;background:#211332;color:#d8b4fe;border:1px solid #6b21a8;padding:7px 12px;border-radius:999px;font-size:13px;margin-bottom:18px}
+    h1{font-size:clamp(40px,6vw,72px);line-height:1.02;margin-bottom:18px}
+    h1 span{color:#a855f7}
+    .hero p{color:#bcbccd;font-size:18px;max-width:650px;margin-bottom:26px}
+    .buttons{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:13px 18px;border-radius:12px;font-weight:700;display:inline-block}
+    .primary{background:#a855f7}.primary:hover{background:#9333ea}
+    .secondary{border:1px solid #3b3b56;background:#151522}
+    .preview{background:linear-gradient(145deg,#1a1a2a,#11111a);border:1px solid #2e2e46;border-radius:24px;padding:24px;box-shadow:0 20px 70px rgba(168,85,247,.15)}
+    .cardmock{background:#f4f4f5;color:#111;border-radius:18px;padding:18px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between}
+    .product{height:170px;border-radius:14px;background:linear-gradient(135deg,#d8b4fe,#c4b5fd);display:grid;place-items:center;font-size:80px}
+    .price{font-size:28px;font-weight:900}.accent{color:#7e22ce}
+    section{padding:70px 0}
+    .section-title{font-size:36px;margin-bottom:10px}.section-sub{color:#a9a9bb;margin-bottom:30px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .box{background:#141420;border:1px solid #2a2a3d;border-radius:18px;padding:22px}
+    .box h3{margin:12px 0 8px}.box p{color:#aaaabd;font-size:15px}
+    .num{width:44px;height:44px;border-radius:12px;background:#27153c;color:#d8b4fe;display:grid;place-items:center;font-weight:800}
+    .portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .work{aspect-ratio:4/5;border-radius:18px;padding:18px;background:linear-gradient(160deg,#2b153f,#171725);border:1px solid #35354d;display:flex;flex-direction:column;justify-content:flex-end}
+    .work:nth-child(2){background:linear-gradient(160deg,#17324b,#151725)}
+    .work:nth-child(3){background:linear-gradient(160deg,#433015,#191716)}
+    .work small{color:#d1d1dd}.work h3{font-size:24px}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .pricebox{background:#141420;border:1px solid #2a2a3d;border-radius:18px;padding:24px}
+    .pricebox.pop{border-color:#a855f7;box-shadow:0 0 0 1px #a855f7 inset}
+    .pricebox h3{font-size:24px}.pricebox .big{font-size:34px;font-weight:900;margin:10px 0}
+    .pricebox ul{padding-left:20px;color:#bdbdcc;margin:16px 0 22px}
+    .contact{background:linear-gradient(135deg,#251038,#12121b);border:1px solid #3f2057;border-radius:24px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    footer{padding:30px 0 45px;color:#88889a;text-align:center}
+    @media(max-width:800px){.hero{grid-template-columns:1fr}.grid3,.portfolio,.pricing{grid-template-columns:1fr}.navlinks{display:none}.contact{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="logo">Maga <span>Cards</span></div><div class="navlinks"><a href="#services">Услуги</a><a href="#portfolio">Работы</a><a href="#prices">Цены</a><a href="#contact">Связаться</a></div></nav></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="badge">Дизайн карточек для Wildberries</div>
+      <h1>Карточки, которые <span>выделяют товар</span></h1>
+      <p>Создаю яркие и понятные карточки товаров: инфографика, преимущества, характеристики и визуальное оформление для маркетплейсов.</p>
+      <div class="buttons"><a class="btn primary" href="#contact">Заказать карточку</a><a class="btn secondary" href="#portfolio">Посмотреть работы</a></div>
+    </div>
+    <div class="preview"><div class="cardmock"><div class="product">🎧</div><div><b class="accent">БЕСПРОВОДНЫЕ НАУШНИКИ</b><div class="price">ХИТ ПРОДАЖ</div><p>До 30 часов работы • Чистый звук • Быстрая зарядка</p></div></div></div>
+  </section>
+
+  <section id="services"><h2 class="section-title">Что я делаю</h2><p class="section-sub">Оформление карточек под разные товары и стили.</p><div class="grid3">
+    <div class="box"><div class="num">01</div><h3>Главная карточка</h3><p>Сильный первый слайд: товар, выгоды, акценты и понятный оффер.</p></div>
+    <div class="box"><div class="num">02</div><h3>Инфографика</h3><p>Преимущества, характеристики, размеры, комплектация и сценарии использования.</p></div>
+    <div class="box"><div class="num">03</div><h3>Серия слайдов</h3><p>Единый стиль для всей карточки товара, чтобы оформление выглядело профессионально.</p></div>
+  </div></section>
+
+  <section id="portfolio"><h2 class="section-title">Примеры работ</h2><p class="section-sub">Здесь можно поставить твои настоящие карточки.</p><div class="portfolio">
+    <div class="work"><small>Wildberries • Электроника</small><h3>Смарт-часы</h3></div>
+    <div class="work"><small>Wildberries • Автотовары</small><h3>Автозапчасти</h3></div>
+    <div class="work"><small>Wildberries • Дом</small><h3>Товары для дома</h3></div>
+  </div></section>
+
+  <section id="prices"><h2 class="section-title">Цены</h2><p class="section-sub">Пример прайса — его легко поменять.</p><div class="pricing">
+    <div class="pricebox"><h3>1 карточка</h3><div class="big">от 150 ₽</div><ul><li>1 дизайн</li><li>Инфографика</li><li>1 правка</li></ul><a class="btn secondary" href="#contact">Заказать</a></div>
+    <div class="pricebox pop"><h3>6 карточек</h3><div class="big">500 ₽</div><ul><li>Единый стиль</li><li>6 слайдов</li><li>2 правки</li></ul><a class="btn primary" href="#contact">Заказать</a></div>
+    <div class="pricebox"><h3>Индивидуально</h3><div class="big">по договорённости</div><ul><li>Большой проект</li><li>Много товаров</li><li>Особый стиль</li></ul><a class="btn secondary" href="#contact">Обсудить</a></div>
+  </div></section>
+
+  <section id="contact"><div class="contact"><div><h2 class="section-title">Нужны карточки для товара?</h2><p class="section-sub" style="margin:0">Напиши мне — обсудим товар, стиль и количество слайдов.</p></div><a class="btn primary" href="https://t.me/your_username" target="_blank">Написать в Telegram</a></div></section>
+</main>
+<footer>© 2026 Maga Cards • Дизайн карточек для маркетплейсов</footer>
+</body>
+</html>
